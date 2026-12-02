@@ -40,6 +40,9 @@ Passionate about automation, problem-solving, and continuous learning.
 ---
 
 ## Featured Projects 🖥️
+### [Smoother Reading Pacer Chrome Extension](https://chromewebstore.google.com/detail/smooth-reading-pacer/nipocfgjajlcjlgfdkkggpkclnkhnmfn?authuser=0&hl=en)
+A reading pacer that glides a highlight or underline smoothly across the words on any webpage.
+Smooth Reading Pacer moves a soft highlight or underline across the words on any webpage. It glides continuously instead of jumping word to word, which gives your eyes a steady guide.
 
 ### [FretboardMecca](https://fretboardmecca.netlify.app)
 Interactive guitar reference for scales, modes, chords, and music theory. Includes a Fretboard Explorer that displays any scale or mode across the neck in multiple keys and tunings, with clickable notes that play guitar sounds. Also features lessons, technique exercises, and practice tools, in a mobile-friendly layout with a light/dark toggle.
