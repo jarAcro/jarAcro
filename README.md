@@ -1,5 +1,5 @@
 # Hi, I'm Chase Jarvis 👋
-## Buy Me A Coffee: buymeacoffee.com/chasejar
+## [Buy Me A Coffee](buymeacoffee.com/chasejar)
 
 **IT Support Technician | Network & Cloud Enthusiast**
 
