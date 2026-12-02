@@ -1,60 +1,66 @@
-# 👋🏻 Hi, I'm Chase Jarvis
-**IT Support Technician / Network & Cloud Enthusiast**  
+# Hi, I'm Chase Jarvis 👋
+
+**IT Support Technician | Network & Cloud Enthusiast**
+
 Passionate about automation, problem-solving, and continuous learning.
 
-📍 **Warsaw, Poland**  
-🎴 **Portfolio:** *(Coming soon)*
+📍 Warsaw, Poland
+🔗 Portfolio: *coming soon*
 
 ---
 
-## 💻 Technical Skills
+## Technical Skills
 
-### **IT & Networking**
-- Windows / Linux administration  
-- Network fundamentals (routing, switching, VLANs, DHCP, DNS)  
-- Hardware diagnostics & troubleshooting  
-- Remote support (L1/L2)  
-- Ansible basics, scripting (Bash & PowerShell)  
-- Cloud fundamentals (Azure – AZ-900)
+### IT & Networking
+- Windows / Linux administration
+- Network fundamentals (routing, switching, VLANs, DHCP, DNS)
+- Hardware diagnostics & troubleshooting
+- Remote support (L1/L2)
+- Ansible basics, scripting (Bash & PowerShell)
+- Workflow automation with Windmill
+- Cloud fundamentals (Azure, AZ-900)
 
-### **Web Development**
-- **Frontend:** HTML, CSS, JavaScript  
-- **Styling:** Tailwind CSS  
-- **UI/UX:** Responsive design, accessibility, interactive UI patterns  
-- **Version Control:** Git & GitHub  
+### Web Development
+- **Frontend:** HTML, CSS, JavaScript
+- **Styling:** Tailwind CSS
+- **UI/UX:** Responsive design, accessibility, interactive UI patterns
+- **Version Control:** Git & GitHub
 
-### **Other Tools & Experience**
-- DaVinci Resolve (Video Editing)  
-
-
----
-
-## 🧠 Soft Skills
-- Strong communication & collaboration  
-- Adaptability & willingness to learn  
-- Attention to detail  
-- Proactive & resourceful  
+### Other Tools
+- DaVinci Resolve (video editing)
 
 ---
 
-## 🖥️ Featured Projects  
-
-### **[Edyta Krzemień Personal Site | Singer](https://edytakrzemien.com)**  
-A elegant site made in the minimal yet classy style.
-
-### **[Przemek Pujemek Personal Site | Composer](https://premislao.com)**  
-Static Personal Site for Polish Composer
-
-### **[Resume Website](https://chasejarvisresume.netlify.app/)**  
-Interactive personal website featuring downloadable certifications and a clean resume looking UI.
-
-### **[Advanced Coordination Acting Technique](https://acatmethod.netlify.app/)**
-Made for a theater in Wrocław called Song of the Goat Theater
+## Soft Skills
+- Strong communication & collaboration
+- Adaptability & willingness to learn
+- Attention to detail
+- Proactive & resourceful
 
 ---
 
-## 📩 Contact  
-I’m open to collaborations and new opportunities!
+## Featured Projects 🖥️
 
-📧 **Email:** Chaseajarvis@gmail.com  
-🔗 **LinkedIn:** https://www.linkedin.com/in/chase-jarvis-526044223/
+### [FretboardMecca](https://fretboardmecca.netlify.app)
+Interactive guitar reference for scales, modes, chords, and music theory. Includes a Fretboard Explorer that displays any scale or mode across the neck in multiple keys and tunings, with clickable notes that play guitar sounds. Also features lessons, technique exercises, and practice tools, in a mobile-friendly layout with a light/dark toggle.
+
+### [Edyta Krzemień | Singer](https://edytakrzemien.com)
+Personal site for a singer, built in an elegant, minimal style.
+
+### [Przemek Pujemek | Composer](https://premislao.com)
+Static personal site for a Polish composer.
+
+### [Resume Website](https://chasejarvisresume.netlify.app/)
+Interactive personal website with downloadable certifications and a clean, resume-style UI.
+
+### [Advanced Coordination Acting Technique](https://acatmethod.netlify.app/)
+Website for Song of the Goat Theatre in Wrocław.
+
+---
+
+## Contact
+
+I'm open to collaborations and new opportunities!
+
+📧 **Email:** Chaseajarvis@gmail.com
+🔗 **LinkedIn:** [linkedin.com/in/chase-jarvis-526044223](https://www.linkedin.com/in/chase-jarvis-526044223/)
